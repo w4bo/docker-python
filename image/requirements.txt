@@ -35,5 +35,5 @@ tqdm==4.70.2
 ultralytics==8.4.260
 urllib3==2.8.1
 xlrd==2.0.2
-xgboost==2.1.4
+xgboost==3.5.0
 yfinance==1.9.0
